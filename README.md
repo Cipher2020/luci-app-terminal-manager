@@ -1,5 +1,4 @@
 # luci-app-terminal-manager
 显示在线终端插件
-别提其他需求，提了我也不会改，水平有限，哈哈哈
-<img width="1184" height="734" alt="image" src="https://github.com/user-attachments/assets/a00692ad-6783-4063-88c6-2b67a7032c70" />
-
+最终版，添加限速功能 添加三种模式
+<img width="1640" height="885" alt="image" src="https://github.com/user-attachments/assets/fb68c82b-892f-4d7b-9efe-67c5352f15eb" />
