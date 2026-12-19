@@ -1,4 +1,4 @@
-# LuCI LAN Terminal Manager 1.0.0-32
+# LuCI LAN Terminal Manager 1.0.0-34
 
 适用目标：OpenWrt / LEDE 24.10.x（opkg）及兼容的 LuCI `luci.mk` 构建环境。
 
@@ -60,4 +60,12 @@ luci-app-terminal-manager/
         └── terminal-manager/logos/*.png
 ```
 
-源码基于用户提供的 1.0.0-31 项目归档整理，版本发布号更新为 1.0.0-32；后台 Lua、前端 JS、配置、菜单、ACL 和图标均保留。该源码包未包含 Git 历史。
+源码基于用户提供的 1.0.0-31 项目归档整理，版本发布号更新为 1.0.0-34；后台 Lua、前端 JS、配置、菜单、ACL 和图标均保留。该源码包未包含 Git 历史。
+
+
+## 流量统计（1.0.0-34）
+
+- 保留累计上传/下载流量；每日明细保留最近 10 天。
+- 另按自然月保存月度汇总，最多保留 24 个月。
+- 不清空 nlbwmon 数据库；基于 nlbwmon MAC 计数器采样增量。
+- 计数器回退时重建基线，不把重置后的当前值直接当作增量。
